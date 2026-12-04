@@ -1,7 +1,7 @@
 url: https://minecraft.wedd.au/api/status
-status: up
-code: 200
-responseTime: 565
-lastUpdated: 2026-12-03T23:10:49.353Z
+status: down
+code: 530
+responseTime: 61
+lastUpdated: 2026-12-04T19:37:16.509Z
 startTime: 2026-07-06T01:53:34.281Z
 generator: Upptime <https://github.com/upptime/upptime>
