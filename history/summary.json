@@ -348,7 +348,7 @@
       "2026-11-09": 195,
       "2026-11-11": 111,
       "2026-11-12": 601,
-      "2026-12-31": 1030,
+      "2026-12-31": 1035,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -391,17 +391,17 @@
     "url": "https://minecraft.wedd.au",
     "icon": "https://icons.duckduckgo.com/ip3/minecraft.wedd.au.ico",
     "slug": "minecraft-status-site",
-    "status": "down",
+    "status": "up",
     "uptime": "81.49%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "95.49%",
+    "uptimeDay": "99.61%",
+    "uptimeWeek": "95.44%",
     "uptimeMonth": "84.08%",
     "uptimeYear": "81.49%",
-    "time": 577,
-    "timeDay": 489,
-    "timeWeek": 612,
-    "timeMonth": 590,
-    "timeYear": 577,
+    "time": 578,
+    "timeDay": 577,
+    "timeWeek": 622,
+    "timeMonth": 593,
+    "timeYear": 578,
     "dailyMinutesDown": {
       "2026-07-22": 604,
       "2026-07-21": 1440,
@@ -472,7 +472,7 @@
       "2026-12-16": 541,
       "2026-12-19": 636,
       "2026-12-30": 454,
-      "2026-12-31": 1
+      "2026-12-31": 6
     }
   },
   {
@@ -480,17 +480,17 @@
     "url": "https://minecraft.wedd.au/api/status",
     "icon": "https://icons.duckduckgo.com/ip3/minecraft.wedd.au.ico",
     "slug": "minecraft-status-api",
-    "status": "down",
+    "status": "up",
     "uptime": "81.50%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "95.49%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "95.44%",
     "uptimeMonth": "84.08%",
     "uptimeYear": "81.50%",
-    "time": 492,
-    "timeDay": 306,
-    "timeWeek": 534,
-    "timeMonth": 516,
-    "timeYear": 492,
+    "time": 493,
+    "timeDay": 456,
+    "timeWeek": 551,
+    "timeMonth": 520,
+    "timeYear": 493,
     "dailyMinutesDown": {
       "2026-07-22": 604,
       "2026-07-21": 1440,
@@ -561,7 +561,7 @@
       "2026-12-16": 541,
       "2026-12-19": 636,
       "2026-12-30": 454,
-      "2026-12-31": 1
+      "2026-12-31": 5
     }
   },
   {
